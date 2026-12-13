@@ -129,5 +129,8 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32 Wi-Fi IoT Weather Station - Rajan Robotics](images/ESP32_WiFi_IoT_Weather_Station.png)
+
+---
 
 Rajan Robotics – Vision to Reality
